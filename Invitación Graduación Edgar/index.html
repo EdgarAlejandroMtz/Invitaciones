@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Invitación - Fiesta de Graduación de Edgar Alejandro Martinez Chavez" />
+  <title>GRADUACIÓN | Edgar Alejandro</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;800&family=Montserrat:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- ✅ Fondo pro con movimiento sutil (sin repetición) -->
+  <div class="bg-fx" aria-hidden="true"></div>
+
+  <div class="sparkles" aria-hidden="true"></div>
+
+  <!-- Pantalla para activar música -->
+  <div id="musicGate" class="music-gate" role="dialog" aria-modal="true" aria-label="Activar música">
+    <div class="music-card">
+      <div class="music-title">🎶 Bienvenido</div>
+      <div class="music-sub">Toca “Entrar” para ver la invitación</div>
+      <button id="btnStartMusic" class="btn" type="button">Entrar</button>
+    </div>
+  </div>
+
+  <!-- Audio de fondo -->
+  <audio id="bgMusic" preload="auto" loop playsinline>
+    <source src="Piano.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Portada" id="hero">
+    <div class="hero-media" id="heroMedia">
+      <img src="Fondo.jpg" alt="Fondo de graduación" />
+    </div>
+    <div class="hero-overlay" id="heroOverlay"></div>
+
+    <div class="hero-content" id="heroContent">
+      <div>
+        <div class="hero-badge">Invitación • Fiesta de Graduación</div>
+        <div class="hero-title">Ing. Sistemas Computacionales</div>
+        <p class="hero-name">Edgar Alejandro Martinez Chavez</p>
+        <div class="hero-hint">Desliza hacia abajo</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTENIDO -->
+  <div class="wrap">
+    <div class="line-wave" aria-hidden="true">
+      <svg viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M140 60 C260 30, 330 90, 450 60 C570 30, 640 90, 760 60"
+              fill="none" stroke="rgba(212,175,55,.70)" stroke-width="2.5"/>
+        <circle cx="450" cy="60" r="6" fill="rgba(212,175,55,1)"/>
+      </svg>
+    </div>
+
+    <!-- CONTADOR -->
+    <section class="section">
+      <div class="faltan" id="countLabel">Faltan</div>
+      <div class="faltan" id="countMessage" style="display:none;">🎉YA ES LA HORA🎉</div>
+
+      <div class="box">
+        <div class="countdown" aria-label="Contador regresivo">
+          <div class="tile"><div class="num" id="d">--</div><div class="lbl">Días</div></div>
+          <div class="tile"><div class="num" id="h">--</div><div class="lbl">Horas</div></div>
+          <div class="tile"><div class="num" id="m">--</div><div class="lbl">Min</div></div>
+          <div class="tile"><div class="num" id="s">--</div><div class="lbl">Seg</div></div>
+        </div>
+      </div>
+
+      <div class="box" style="margin-top:16px;">
+        <p class="muted" style="font-weight:600;">¡Acompáñanos en este día tan especial!</p>
+        <p class="muted" style="margin-top:10px;">
+          Quisiéramos compartir un momento agradable contigo para celebrar este triunfo.
+        </p>
+      </div>
+    </section>
+
+    <div class="line-wave" aria-hidden="true">
+      <svg viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M120 60 C240 20, 330 100, 450 60 C570 20, 660 100, 780 60"
+              fill="none" stroke="rgba(212,175,55,.70)" stroke-width="2.5"/>
+        <circle cx="450" cy="60" r="6" fill="rgba(212,175,55,1)"/>
+      </svg>
+    </div>
+
+    <!-- LUGAR -->
+    <section class="section">
+      <div class="title">Quinta Las Torres</div>
+
+      <div class="box">
+        <div class="venue-photo">
+          <img src="quinta-las-torres.png" alt="Quinta Las Torres" />
+        </div>
+
+        <p class="subtitle" style="margin-top:12px;">Sábado 4 de Abril</p>
+        <p class="subtitle" style="margin-top:6px;">7:00 p.m. a 2:00 a.m.</p>
+
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://www.google.com/maps/search/?api=1&query=C.+Martin+Lopez+1704,+Divisi%C3%B3n+del+Nte+III+Etapa,+31064+Chihuahua,+Chih.">
+          Ubicación
+        </a>
+      </div>
+    </section>
+
+    <div class="line-wave" aria-hidden="true">
+      <svg viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M80 60 H820" stroke="rgba(212,175,55,.55)" stroke-width="2" />
+        <circle cx="450" cy="60" r="6" fill="rgba(212,175,55,1)"/>
+      </svg>
+    </div>
+
+    <!-- VESTIMENTA -->
+    <section class="section">
+      <img class="icon-top" src="vestimenta.png" alt="Vestimenta" />
+      <div class="title-script">Código de vestimenta</div>
+
+      <div class="box">
+        <p class="muted" style="font-weight:700; letter-spacing:.22em; text-transform:uppercase;">-CASUAL-</p>
+        <p class="muted" style="margin-top:10px;">Va a haber alberca 🏊‍♂️ (trae traje de baño y toalla)</p>
+      </div>
+    </section>
+
+    <!-- RECORDATORIO BEBIDAS -->
+    <section class="section">
+      <div class="box" style="margin-top:16px;">
+        <p class="muted" style="font-weight:700; letter-spacing:.10em; text-transform:uppercase;">
+          🍻 No olvides llevar lo que quieras tomar 🍻
+        </p>
+      </div>
+    </section>
+
+    <div class="line-wave" aria-hidden="true">
+      <svg viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M140 60 C260 30, 330 90, 450 60 C570 30, 640 90, 760 60"
+              fill="none" stroke="rgba(212,175,55,.70)" stroke-width="2.5"/>
+        <circle cx="450" cy="60" r="6" fill="rgba(212,175,55,1)"/>
+      </svg>
+    </div>
+
+
+    <!-- WHATSAPP -->
+    <section class="section">
+      <img class="icon-top" src="whatsapp-oro.png" alt="WhatsApp" />
+      <div class="title-script">Confirma tu asistencia vía Whatsapp</div>
+      <p class="subtitle">ANTES DEL 4 DE ABRIL 2026</p>
+
+      <div class="box">
+        <p class="muted">Da click en el botón inferior para confirmar asistencia</p>
+
+        <a class="btn" target="_blank" rel="noopener"
+           href="https://wa.me/5216143718805?text=Hola%20Edgar%20Martinez%2C%20confirmo%20mi%20asistencia%20a%20tu%20fiesta%20de%20graduaci%C3%B3n%20%F0%9F%8E%93%F0%9F%8E%89">
+          Enviar mensaje
+        </a>
+      </div>
+    </section>
+
+    <div class="line-wave" aria-hidden="true">
+      <svg viewBox="0 0 900 120" xmlns="http://www.w3.org/2000/svg">
+        <path d="M80 60 H820" stroke="rgba(212,175,55,.55)" stroke-width="2" />
+        <circle cx="450" cy="60" r="6" fill="rgba(212,175,55,1)"/>
+      </svg>
+    </div>
+
+    <!-- SUGERENCIA DE REGALO -->
+    <section class="section">
+      <img class="icon-top icon-gift" src="regalo.png" alt="Regalo" />
+      <div class="title-script">Sugerencia de regalo</div>
+
+      <div class="box">
+        <p class="muted">
+          Su presencia es lo más importante para nosotros; sin embargo, si desea obsequiarnos algún detalle,
+          agradeceríamos mucho que fuera en efectivo.
+        </p>
+      </div>
+    </section>
+
+    <div class="final">¡Te esperamos!</div>
+    <div class="studio">2026 | <b>EdMtz</b> Estudio Creativo</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
